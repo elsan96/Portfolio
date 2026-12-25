@@ -3,7 +3,9 @@
 Source of [sarasanjabi.site](https://sarasanjabi.site).
 
 - `site/index.html`: the whole page, styles and scripts included
+- `site/silvarite-10s.mp4`, `site/silvarite-poster.jpg`: the SILVARITE gameplay video and its cover
 - `site/road-rage-10s.mp4`, `site/road-rage-poster.jpg`: the ROAD RAGE gameplay video and its cover
+- `site/the-maze-10s.mp4`, `site/the-maze-poster.jpg`: THE MAZE gameplay video and its cover
 - `scripts/build.py`: builds the version to deploy
 
 ## Preview
